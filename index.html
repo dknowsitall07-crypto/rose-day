@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For Shriya 🌹</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(#fff5f7, #ffeef2);
+      color: #4a1c2c;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: white;
+      width: 90%;
+      max-width: 500px;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      text-align: center;
+      animation: fade 0.8s ease;
+    }
+    h2 {
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    input, textarea {
+      width: 100%;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      font-family: inherit;
+      font-size: 14px;
+    }
+    textarea {
+      resize: none;
+      height: 90px;
+    }
+    button {
+      margin-top: 20px;
+      background: #d6336c;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 25px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #b82a5a;
+    }
+    .rose {
+      font-size: 60px;
+      margin: 20px 0;
+    }
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card" id="page1">
+  <h2>Let’s go back for a second…</h2>
+  <p>
+    Do you remember the day we first kissed?<br>
+    Tell me the date, and how it felt.
+  </p>
+  <input type="date">
+  <textarea placeholder="It felt like..."></textarea>
+  <button onclick="next(1)">Next 🤍</button>
+</div>
+
+<div class="card" id="page2" style="display:none;">
+  <h2>Every memory has a soundtrack</h2>
+  <p>
+    There was a song playing around us that day.<br>
+    What was it?
+  </p>
+  <input type="text" placeholder="Song name...">
+  <button onclick="next(2)">Unlock the last one 🌸</button>
+</div>
+
+<div class="card" id="page3" style="display:none;">
+  <h2>No right words. Just yours.</h2>
+  <p>
+    Forget dates. Forget songs.<br>
+    Tell me what you *actually* feel about me.
+  </p>
+  <textarea placeholder="When I think of you..."></textarea>
+  <button onclick="next(3)">Show me 🌹</button>
+</div>
+
+<div class="card" id="page4" style="display:none;">
+  <div class="rose">🌹</div>
+  <h2>Happy Rose Day, Shriya</h2>
+  <p>
+    These roses aren’t here just because it’s Rose Day.<br>
+    They’re here because somewhere between a date,<br>
+    a song, and your words…<br><br>
+    I found my favorite feeling.<br>
+    And it’s you.
+  </p>
+  <p style="margin-top:20px; font-size:13px;">
+    Always choosing you.<br>— Yours
+  </p>
+</div>
+
+<script>
+  function next(page) {
+    document.getElementById("page" + page).style.display = "none";
+    document.getElementById("page" + (page + 1)).style.display = "block";
+  }
+</script>
+
+</body>
+</html>
